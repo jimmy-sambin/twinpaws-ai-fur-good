@@ -1,0 +1,251 @@
+{
+  "n_animals": 14652,
+  "pareto": [
+    {
+      "alpha": 0.0,
+      "mean_visual_sim": -0.0096,
+      "mean_urgency": 1.0
+    },
+    {
+      "alpha": 0.1,
+      "mean_visual_sim": 0.7268,
+      "mean_urgency": 0.9957
+    },
+    {
+      "alpha": 0.2,
+      "mean_visual_sim": 0.7497,
+      "mean_urgency": 0.9918
+    },
+    {
+      "alpha": 0.3,
+      "mean_visual_sim": 0.7632,
+      "mean_urgency": 0.9874
+    },
+    {
+      "alpha": 0.4,
+      "mean_visual_sim": 0.7709,
+      "mean_urgency": 0.9835
+    },
+    {
+      "alpha": 0.5,
+      "mean_visual_sim": 0.7787,
+      "mean_urgency": 0.9771
+    },
+    {
+      "alpha": 0.6,
+      "mean_visual_sim": 0.7877,
+      "mean_urgency": 0.9656
+    },
+    {
+      "alpha": 0.7,
+      "mean_visual_sim": 0.795,
+      "mean_urgency": 0.9521
+    },
+    {
+      "alpha": 0.8,
+      "mean_visual_sim": 0.8043,
+      "mean_urgency": 0.9224
+    },
+    {
+      "alpha": 0.9,
+      "mean_visual_sim": 0.8205,
+      "mean_urgency": 0.8283
+    },
+    {
+      "alpha": 1.0,
+      "mean_visual_sim": 0.834,
+      "mean_urgency": 0.4664
+    }
+  ],
+  "n_duplicate_pairs": 3766,
+  "duplicate_examples": [
+    {
+      "a": "df880995b",
+      "b": "6697a7f62",
+      "cos": 1.0
+    },
+    {
+      "a": "d0eb1073d",
+      "b": "f653550ac",
+      "cos": 1.0
+    },
+    {
+      "a": "902624c4b",
+      "b": "a07440416",
+      "cos": 1.0
+    },
+    {
+      "a": "01d646ea8",
+      "b": "6ff9b83f0",
+      "cos": 1.0
+    },
+    {
+      "a": "25079d00a",
+      "b": "c7c6fc160",
+      "cos": 1.0
+    },
+    {
+      "a": "d0c3c032a",
+      "b": "5174e0542",
+      "cos": 1.0
+    },
+    {
+      "a": "0e49eebb3",
+      "b": "ae089cd20",
+      "cos": 1.0
+    },
+    {
+      "a": "cff311279",
+      "b": "f3db279d0",
+      "cos": 1.0
+    },
+    {
+      "a": "ddb8bed60",
+      "b": "4c6fe4100",
+      "cos": 1.0
+    },
+    {
+      "a": "1f70f8112",
+      "b": "7595f467b",
+      "cos": 1.0
+    }
+  ],
+  "demo": [
+    {
+      "query": {
+        "PetID": "7ed568ab9",
+        "p_longstay": 0.411,
+        "pawpularity": 58.8
+      },
+      "twins": [
+        {
+          "PetID": "51cdc726a",
+          "cos": 0.954,
+          "p_longstay": 0.551,
+          "expected_cost_myr": 641.0
+        },
+        {
+          "PetID": "d52f229d1",
+          "cos": 0.953,
+          "p_longstay": 0.149,
+          "expected_cost_myr": 247.0
+        },
+        {
+          "PetID": "9493ee8ee",
+          "cos": 0.952,
+          "p_longstay": 0.124,
+          "expected_cost_myr": 707.0
+        }
+      ]
+    },
+    {
+      "query": {
+        "PetID": "e73b8f98b",
+        "p_longstay": 0.264,
+        "pawpularity": 40.9
+      },
+      "twins": [
+        {
+          "PetID": "6a7027972",
+          "cos": 0.843,
+          "p_longstay": 0.048,
+          "expected_cost_myr": 265.0
+        },
+        {
+          "PetID": "895f73f14",
+          "cos": 0.837,
+          "p_longstay": 0.251,
+          "expected_cost_myr": 491.0
+        },
+        {
+          "PetID": "780c099b4",
+          "cos": 0.832,
+          "p_longstay": 0.347,
+          "expected_cost_myr": 442.0
+        }
+      ]
+    },
+    {
+      "query": {
+        "PetID": "f14086e70",
+        "p_longstay": 0.002,
+        "pawpularity": 36.1
+      },
+      "twins": [
+        {
+          "PetID": "ef1c393e4",
+          "cos": 0.858,
+          "p_longstay": 0.153,
+          "expected_cost_myr": 395.0
+        },
+        {
+          "PetID": "353c89ed3",
+          "cos": 0.839,
+          "p_longstay": 0.215,
+          "expected_cost_myr": 301.0
+        },
+        {
+          "PetID": "aa7dc1913",
+          "cos": 0.831,
+          "p_longstay": 0.019,
+          "expected_cost_myr": 250.0
+        }
+      ]
+    },
+    {
+      "query": {
+        "PetID": "4040a04bb",
+        "p_longstay": 0.008,
+        "pawpularity": 32.6
+      },
+      "twins": [
+        {
+          "PetID": "e09995135",
+          "cos": 0.913,
+          "p_longstay": 0.074,
+          "expected_cost_myr": 180.0
+        },
+        {
+          "PetID": "b1367c404",
+          "cos": 0.909,
+          "p_longstay": 0.485,
+          "expected_cost_myr": 385.0
+        },
+        {
+          "PetID": "b23e29c89",
+          "cos": 0.908,
+          "p_longstay": 0.149,
+          "expected_cost_myr": 374.0
+        }
+      ]
+    },
+    {
+      "query": {
+        "PetID": "baefc2985",
+        "p_longstay": 0.146,
+        "pawpularity": 44.7
+      },
+      "twins": [
+        {
+          "PetID": "bd331b74e",
+          "cos": 0.898,
+          "p_longstay": 0.106,
+          "expected_cost_myr": 468.0
+        },
+        {
+          "PetID": "f246cb734",
+          "cos": 0.884,
+          "p_longstay": 0.122,
+          "expected_cost_myr": 310.0
+        },
+        {
+          "PetID": "86d02f6a8",
+          "cos": 0.868,
+          "p_longstay": 0.218,
+          "expected_cost_myr": 532.0
+        }
+      ]
+    }
+  ],
+  "index_size_mb": 3.58
+}

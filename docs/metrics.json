@@ -1,0 +1,96 @@
+{
+  "eda": {
+    "n_pets": 14993,
+    "longstay_rate": 0.28,
+    "n_rescuers": 5595,
+    "pawpularity_rows": 9912
+  },
+  "longstay_model": {
+    "auc_groupkfold": 0.7719,
+    "auc_random_leaky": 0.8325,
+    "leak_gap": 0.0605,
+    "auc_calibrated": 0.7766,
+    "brier": 0.1624
+  },
+  "economic": {
+    "cost_median_myr": 382.0,
+    "days_covered_random": 196.0,
+    "days_covered_model": 240.0,
+    "uplift_vs_random_pct": 22.3,
+    "funded_true_longstay": 0.88
+  },
+  "vision": {
+    "feat_dim": 1024,
+    "rmse_val": 20.69,
+    "int8_size_mb": 1.8,
+    "fp32_size_mb": 6.7,
+    "latency_ms_cpu_int8": 27.0,
+    "n_pets_embedded": 14652
+  },
+  "refuge": {
+    "auc_longstay_form_only": 0.7141,
+    "onnx_parity_gap": 0.0,
+    "latency_ms_cpu": 0.18,
+    "size_mb": 7.0
+  },
+  "matching": {
+    "pareto": [
+      {
+        "alpha": 0.0,
+        "sim": 0.253,
+        "urgency": 1.0
+      },
+      {
+        "alpha": 0.1,
+        "sim": 0.807,
+        "urgency": 0.997
+      },
+      {
+        "alpha": 0.2,
+        "sim": 0.826,
+        "urgency": 0.994
+      },
+      {
+        "alpha": 0.3,
+        "sim": 0.837,
+        "urgency": 0.99
+      },
+      {
+        "alpha": 0.4,
+        "sim": 0.846,
+        "urgency": 0.985
+      },
+      {
+        "alpha": 0.5,
+        "sim": 0.853,
+        "urgency": 0.98
+      },
+      {
+        "alpha": 0.6,
+        "sim": 0.859,
+        "urgency": 0.972
+      },
+      {
+        "alpha": 0.7,
+        "sim": 0.865,
+        "urgency": 0.961
+      },
+      {
+        "alpha": 0.8,
+        "sim": 0.872,
+        "urgency": 0.939
+      },
+      {
+        "alpha": 0.9,
+        "sim": 0.881,
+        "urgency": 0.884
+      },
+      {
+        "alpha": 1.0,
+        "sim": 0.898,
+        "urgency": 0.441
+      }
+    ],
+    "duplicate_pairs": 36824
+  }
+}

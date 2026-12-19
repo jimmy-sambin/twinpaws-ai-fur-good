@@ -1,0 +1,29 @@
+{
+  "features": [
+    "Type",
+    "Age",
+    "Breed1",
+    "Breed2",
+    "Gender",
+    "MaturitySize",
+    "FurLength",
+    "Vaccinated",
+    "Dewormed",
+    "Sterilized",
+    "Health",
+    "Quantity",
+    "Fee",
+    "State"
+  ],
+  "days_map": [
+    1,
+    7,
+    30,
+    90,
+    180
+  ],
+  "validation": {
+    "auc_longstay": 0.7105,
+    "log_loss": 1.5196
+  }
+}

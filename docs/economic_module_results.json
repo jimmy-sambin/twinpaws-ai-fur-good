@@ -1,0 +1,24 @@
+{
+  "multiclass_log_loss": 1.6638,
+  "expected_cost_median_myr": 380.55639330091907,
+  "expected_cost_p90_myr": 680.8680362837002,
+  "sim_budget_myr": 1000.0,
+  "sim_n_animals": 8,
+  "days_covered_random": 196.3,
+  "days_covered_model": 240.0,
+  "uplift_vs_random_pct": 22.3,
+  "funded_true_longstay_rate": 0.875,
+  "base_longstay_rate": 0.28,
+  "assumptions": {
+    "days_map": {
+      "0": 1,
+      "1": 7,
+      "2": 30,
+      "3": 90,
+      "4": 180
+    },
+    "food_myr_per_day": 4.0,
+    "sterilization_myr": 120.0,
+    "per_animal_myr_monthly": 120.0
+  }
+}
