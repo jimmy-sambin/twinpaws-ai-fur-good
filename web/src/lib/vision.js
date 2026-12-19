@@ -15,12 +15,12 @@ export async function loadModel(onProgress) {
   if (session) return session;
   ort.env.wasm.numThreads = 1; // simplicite cross-browser
   ort.env.wasm.wasmPaths = "/ort/"; // self-hosted, zero dependance CDN
-  onProgress?.("Chargement du modèle IA (6,4 Mo)…");
+  onProgress?.("Loading the AI model (6.4 MB)…");
   // FP32 : compatible avec tous les builds WASM (l'INT8/ConvInteger n'est
   // pas supporté par onnxruntime-web 1.19, requis pour la limite 25 Mo de Pages)
   session = await ort.InferenceSession.create("/models/vision_model_fp32.onnx",
     { executionProviders: ["wasm"], graphOptimizationLevel: "all" });
-  onProgress?.("Modèle prêt.");
+  onProgress?.("Model ready.");
   return session;
 }
 
@@ -65,12 +65,12 @@ export async function analyze(file) {
 
 export function advices(flags) {
   const tips = [];
-  if (flags["Eyes"] < 0.5) tips.push("Cadrez les yeux de votre animal bien en évidence 👀");
-  if (flags["Blur"] > 0.5) tips.push("Photo un peu floue — stabilisez le téléphone 📸");
-  if (flags["Near"] < 0.5) tips.push("Rapprochez-vous de votre animal");
-  if (flags["Face"] < 0.5) tips.push("Le visage n'est pas assez visible");
-  if (flags["Group"] > 0.5) tips.push("Plusieurs animaux : isolez celui que vous présentez");
-  if (flags["Occlusion"] > 0.5) tips.push("Quelque chose cache votre animal");
-  if (!tips.length) tips.push("Excellente photo ! Rien à améliorer 🌟");
+  if (flags["Eyes"] < 0.5) tips.push("Frame your pet's eyes clearly 👀");
+  if (flags["Blur"] > 0.5) tips.push("Slightly blurry photo — steady your phone 📸");
+  if (flags["Near"] < 0.5) tips.push("Get closer to your pet");
+  if (flags["Face"] < 0.5) tips.push("The face isn't visible enough");
+  if (flags["Group"] > 0.5) tips.push("Several animals: isolate the one you're presenting");
+  if (flags["Occlusion"] > 0.5) tips.push("Something is covering your pet");
+  if (!tips.length) tips.push("Excellent photo! Nothing to improve 🌟");
   return tips;
 }
